@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alur Pelayanan Ujian Sidang Skripsi — PGSD UPI Kampus Serang</title>
+<meta name="description" content="Panduan lengkap alur pelayanan ujian sidang skripsi Program Studi PGSD UPI Kampus Serang: tahapan, persyaratan berkas per jalur, dan tautan formulir.">
+<style>
+  :root{
+    --maroon:#7A1526;
+    --maroon-deep:#5E0F1D;
+    --crimson:#B0202F;
+    --gold:#B98A2E;
+    --gold-soft:#EBDCB4;
+    --ink:#241F1D;
+    --muted:#6B655F;
+    --paper:#FBFAF8;
+    --card:#FFFFFF;
+    --line:#E7E0D6;
+    --blue:#2F5DA6;
+    --blue-deep:#234A85;
+    --blue-soft:#EAF0FA;
+    --ok:#2E7D4F;
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --wrap:940px;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(36,31,29,.05),0 10px 30px -18px rgba(36,31,29,.35);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--maroon)}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+  .eyebrow{
+    font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold);margin:0 0 .5rem;
+  }
+  h2.section-title{
+    font-family:var(--serif);font-weight:700;color:var(--maroon-deep);
+    font-size:clamp(1.35rem,3vw,1.75rem);line-height:1.25;margin:0 0 .35rem;
+  }
+  .section-lede{color:var(--muted);margin:0 0 1.6rem;max-width:60ch}
+  section{padding:clamp(2.6rem,6vw,4rem) 0;border-bottom:1px solid var(--line)}
+
+  /* ---------- Masthead ---------- */
+  header.masthead{
+    background:
+      radial-gradient(120% 140% at 85% -20%, rgba(185,138,46,.22), transparent 55%),
+      linear-gradient(180deg,var(--maroon) 0%,var(--maroon-deep) 100%);
+    color:#fff;position:relative;overflow:hidden;border-bottom:3px solid var(--gold);
+  }
+  header.masthead::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold-soft),transparent);
+  }
+  .mast-inner{padding:clamp(2.2rem,6vw,3.6rem) 0 clamp(2rem,5vw,3rem)}
+  .institution{
+    font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold-soft);margin:0 0 1.4rem;font-weight:600;
+  }
+  .institution b{color:#fff;font-weight:700}
+  .crest{
+    display:inline-flex;align-items:center;gap:.55rem;
+    border:1px solid rgba(235,220,180,.4);border-radius:999px;
+    padding:.32rem .8rem .32rem .5rem;margin-bottom:1.5rem;
+  }
+  .crest .seal{
+    width:26px;height:26px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 50% 38%,#F2D98A,var(--gold) 70%);
+    display:grid;place-items:center;color:var(--maroon-deep);font-weight:800;
+    font-family:var(--serif);font-size:.8rem;
+  }
+  .crest span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft)}
+  h1{
+    font-family:var(--serif);font-weight:700;margin:0;
+    font-size:clamp(2rem,5.4vw,3.1rem);line-height:1.08;letter-spacing:-.01em;
+  }
+  h1 .sub{display:block;color:var(--gold-soft);font-size:clamp(1rem,2.4vw,1.35rem);
+    font-weight:400;font-style:italic;margin-top:.5rem;letter-spacing:0}
+  .mast-desc{max-width:56ch;color:rgba(255,255,255,.9);margin:1.3rem 0 0;font-size:1.02rem}
+  .mast-meta{
+    margin-top:1.7rem;display:flex;flex-wrap:wrap;gap:.5rem .7rem;font-size:.8rem;
+  }
+  .chip{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:rgba(255,255,255,.08);border:1px solid rgba(235,220,180,.28);
+    padding:.34rem .7rem;border-radius:999px;color:#fff;
+  }
+  .chip .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+
+  /* ---------- Quick access forms ---------- */
+  .forms{background:#fff}
+  .form-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.9rem}
+  .form-btn{
+    display:flex;align-items:flex-start;gap:.85rem;text-decoration:none;color:var(--ink);
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:1rem 1.05rem;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+  }
+  .form-btn:hover,.form-btn:focus-visible{
+    transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--gold);outline:none;
+  }
+  .form-btn .ico{
+    flex:none;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(160deg,#fbeef0,#f6e6c9);color:var(--maroon);font-weight:800;
+    font-family:var(--serif);
+  }
+  .form-btn .txt{min-width:0}
+  .form-btn .lab{font-weight:600;font-size:.96rem;line-height:1.25;display:block}
+  .form-btn .hint{font-size:.76rem;color:var(--muted);margin-top:.18rem;display:flex;align-items:center;gap:.3rem}
+  .arr{width:12px;height:12px;flex:none}
+
+  /* ---------- Timeline ---------- */
+  .timeline{position:relative;margin-top:.5rem;padding-left:0}
+  .track{position:relative;padding-left:64px}
+  .track::before{
+    content:"";position:absolute;left:23px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(180deg,var(--gold) 0%,var(--maroon) 12%,var(--maroon) 100%);
+  }
+  .step{position:relative;padding:0 0 1.9rem}
+  .step:last-child{padding-bottom:0}
+  .step .num{
+    position:absolute;left:-64px;top:-2px;width:48px;height:48px;border-radius:50%;
+    background:var(--card);border:2px solid var(--maroon);color:var(--maroon-deep);
+    display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.15rem;
+    box-shadow:0 0 0 5px var(--paper);
+  }
+  .step h3{margin:.2rem 0 .35rem;font-size:1.06rem;color:var(--ink);font-weight:700}
+  .step p{margin:0;color:var(--muted)}
+  .meta{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
+  .tag{
+    font-size:.68rem;letter-spacing:.04em;text-transform:uppercase;font-weight:600;
+    padding:.22rem .55rem;border-radius:6px;background:#F3EEE6;color:#6a5d45;border:1px solid #E7DCC7;
+  }
+  .tag.out{background:var(--blue-soft);color:var(--blue-deep);border-color:#cfe0f4}
+
+  /* decision node */
+  .decision{position:relative;padding:0 0 1.9rem}
+  .decision .diamond{
+    position:absolute;left:-64px;top:0;width:44px;height:44px;margin:2px;
+    background:linear-gradient(150deg,#F2D98A,var(--gold));transform:rotate(45deg);
+    border-radius:9px;box-shadow:0 0 0 5px var(--paper);display:grid;place-items:center;
+  }
+  .decision .diamond span{transform:rotate(-45deg);color:var(--maroon-deep);font-weight:800;font-size:1.2rem}
+  .decision .dbody{
+    background:#fff;border:1px solid var(--gold-soft);border-radius:12px;padding:1rem 1.1rem;
+    box-shadow:var(--shadow);
+  }
+  .decision h3{margin:0 0 .7rem;font-size:1.02rem;color:var(--maroon-deep)}
+  .branch{display:flex;gap:.65rem;align-items:flex-start;padding:.5rem 0;border-top:1px dashed var(--line)}
+  .branch:first-of-type{border-top:0;padding-top:0}
+  .branch .b-lab{
+    flex:none;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:.24rem .6rem;border-radius:6px;
+    min-width:56px;text-align:center;
+  }
+  .b-lab.no{background:#FBE9E7;color:#B0202F}
+  .b-lab.yes{background:#E7F3EC;color:var(--ok)}
+  .branch p{margin:0;font-size:.92rem;color:var(--muted)}
+
+  /* ---------- Requirements tabs ---------- */
+  .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+  .tab{
+    font-family:var(--sans);font-size:.92rem;font-weight:600;cursor:pointer;
+    background:#fff;border:1px solid var(--line);color:var(--muted);
+    padding:.6rem 1.05rem;border-radius:999px;transition:all .15s ease;
+  }
+  .tab[aria-selected="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff}
+  .tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .panel{display:none}
+  .panel.active{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .req-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:.9rem;flex-wrap:wrap}
+  .req-head h3{font-family:var(--serif);color:var(--maroon-deep);margin:0;font-size:1.15rem}
+  .count{font-size:.78rem;color:var(--muted);background:#F3EEE6;padding:.2rem .6rem;border-radius:999px}
+  ol.docs{list-style:none;margin:0;padding:0;columns:2;column-gap:2rem}
+  ol.docs li{
+    break-inside:avoid;display:flex;gap:.6rem;padding:.42rem 0;align-items:flex-start;
+    border-bottom:1px solid var(--line);
+  }
+  ol.docs li .n{
+    flex:none;width:22px;height:22px;border-radius:6px;background:#fbeef0;color:var(--maroon);
+    font-size:.72rem;font-weight:700;display:grid;place-items:center;margin-top:.1rem;
+  }
+  ol.docs li span.d{font-size:.94rem}
+  ol.docs li em{font-style:normal;color:var(--gold);font-size:.72rem;font-weight:700;display:block;letter-spacing:.03em;margin-top:.1rem}
+
+  /* Map biru callout */
+  .mapbiru{
+    margin-top:1.7rem;background:var(--blue-soft);border:1px solid #cfe0f4;border-left:5px solid var(--blue);
+    border-radius:12px;padding:1.15rem 1.25rem;position:relative;
+  }
+  .mapbiru h3{margin:0 0 .3rem;color:var(--blue-deep);font-family:var(--serif);font-size:1.08rem;display:flex;align-items:center;gap:.5rem}
+  .mapbiru .folder{width:22px;height:16px;border-radius:2px 4px 4px 4px;background:var(--blue);position:relative;flex:none}
+  .mapbiru .folder::before{content:"";position:absolute;top:-4px;left:0;width:10px;height:5px;background:var(--blue);border-radius:2px 2px 0 0}
+  .mapbiru p.small{margin:.1rem 0 .7rem;font-size:.9rem;color:var(--blue-deep)}
+  .pills{display:flex;flex-wrap:wrap;gap:.45rem}
+  .pill{background:#fff;border:1px solid #cfe0f4;color:var(--blue-deep);font-size:.82rem;padding:.32rem .65rem;border-radius:999px}
+  .pill.only{background:#FFF7E8;border-color:var(--gold-soft);color:#8a6d1f}
+
+  /* ---------- Naming rule ---------- */
+  .naming{background:#fff}
+  .rulebox{
+    background:linear-gradient(180deg,#fff, #fdfbf6);border:1px solid var(--gold-soft);border-radius:var(--radius);
+    padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+  }
+  .rulebox p{margin:0 0 1rem}
+  .example{background:#241F1D;color:#f4efe7;border-radius:10px;padding:1rem 1.15rem;font-size:.92rem}
+  .example .k{color:var(--gold-soft);font-weight:600}
+  .example .row{display:flex;gap:.6rem;padding:.28rem 0;flex-wrap:wrap}
+  .example .file{font-family:var(--serif);color:#fff}
+  .example .plus{color:#c9a04a}
+
+  /* ---------- Notes ---------- */
+  .notes ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+  .notes li{
+    display:flex;gap:.75rem;background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.05rem;align-items:flex-start;
+  }
+  .notes li .mark{color:var(--gold);font-weight:800;flex:none;font-size:1.1rem;line-height:1.4}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--maroon-deep);color:#efe3e5;border-bottom:0}
+  footer .wrap{padding-top:2.6rem;padding-bottom:2.4rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem}
+  footer h4{font-family:var(--serif);color:#fff;margin:0 0 .7rem;font-size:1.05rem}
+  footer p,footer a{color:#e4d3d6;font-size:.9rem;margin:.25rem 0;text-decoration:none}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .sign{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.3rem;font-size:.84rem;color:#d8c3c6}
+  .sign b{color:#fff}
+
+  a.top{
+    display:inline-block;margin-top:1rem;font-size:.82rem;color:var(--gold-soft);
+    text-decoration:none;border:1px solid rgba(235,220,180,.3);padding:.4rem .8rem;border-radius:999px;
+  }
+  a.top:hover{background:rgba(255,255,255,.06)}
+
+  @media (max-width:640px){
+    ol.docs{columns:1}
+    .foot-grid{grid-template-columns:1fr}
+    .track{padding-left:56px}
+    .track::before{left:19px}
+    .step .num,.decision .diamond{left:-56px}
+    .step .num{width:42px;height:42px;font-size:1rem}
+    .decision .diamond{width:40px;height:40px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+  }
+  @media print{
+    header.masthead,footer{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .form-btn,.tab{box-shadow:none}
+    .panel{display:block!important}
+    a.top{display:none}
+    section{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead" id="atas">
+  <div class="wrap mast-inner">
+    <p class="institution">Kementerian Pendidikan Tinggi, Sains, dan Teknologi · <b>Universitas Pendidikan Indonesia</b> · Kampus UPI di Serang</p>
+    <div class="crest"><span class="seal">U</span><span>Program Studi PGSD</span></div>
+    <h1>Alur Pelayanan<br>Ujian Sidang Skripsi
+      <span class="sub">Program Studi Pendidikan Guru Sekolah Dasar — Kampus UPI di Serang</span>
+    </h1>
+    <p class="mast-desc">Panduan resmi tahapan, berkas, dan formulir bagi mahasiswa yang akan mengajukan ujian sidang skripsi — berlaku untuk <b>Jalur Skripsi</b> maupun <b>Jalur Artikel Setara Skripsi</b>.</p>
+    <div class="mast-meta">
+      <span class="chip"><span class="dot"></span>10 tahapan berurutan</span>
+      <span class="chip"><span class="dot"></span>2 jalur kelulusan</span>
+      <span class="chip"><span class="dot"></span>Pengajuan via SIAS</span>
+    </div>
+  </div>
+</header>
+
+<!-- QUICK ACCESS FORMS -->
+<section class="forms" id="formulir">
+  <div class="wrap">
+    <p class="eyebrow">Akses Cepat</p>
+    <h2 class="section-title">Formulir &amp; Tautan Penting</h2>
+    <p class="section-lede">Semua formulir dibuka di tab baru. Isi sesuai kebutuhan dan pastikan kelengkapan berkas sebelum mengunggah.</p>
+    <div class="form-grid">
+
+      <a class="form-btn" href="https://s.id/form_cek_plagiarisme" target="_blank" rel="noopener">
+        <span class="ico">1</span>
+        <span class="txt"><span class="lab">Form Cek Plagiarisme</span>
+          <span class="hint">Unggah naskah ber-TTD <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+      <a class="form-btn" href="https://s.id/Form_Berkas_Syarat_Sidang_Skripsi" target="_blank" rel="noopener">
+        <span class="ico">2</span>
+        <span class="txt"><span class="lab">Form Pengumpulan Berkas Persyaratan Sidang</span>
+          <span class="hint">Unggah berkas sesuai jalur <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+      <a class="form-btn" href="https://s.id/Formulir_Daftar_Sidang_Skripsi" target="_blank" rel="noopener">
+        <span class="ico">3</span>
+        <span class="txt"><span class="lab">Formulir Pendaftaran Sidang</span>
+          <span class="hint">Unduh &amp; isi data diri <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+      <a class="form-btn" href="https://s.id/Form_Pemilihan_Dosen_Pembimbing_Skripsi" target="_blank" rel="noopener">
+        <span class="ico">4</span>
+        <span class="txt"><span class="lab">Form Pemilihan Dosen Pembimbing</span>
+          <span class="hint">Skripsi <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+      <a class="form-btn" href="https://s.id/folder_berkas_ujian_sidang" target="_blank" rel="noopener">
+        <span class="ico">5</span>
+        <span class="txt"><span class="lab">Folder Berkas Ujian Sidang</span>
+          <span class="hint">Arsip &amp; contoh berkas <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+      <a class="form-btn" href="https://s.id/form_pengisian_kelengkapan_SKPI" target="_blank" rel="noopener">
+        <span class="ico">6</span>
+        <span class="txt"><span class="lab">Form Kelengkapan SKPI</span>
+          <span class="hint">Lulusan PGSD 2026 <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+      <a class="form-btn" href="https://bit.ly/bebas_lab" target="_blank" rel="noopener">
+        <span class="ico">7</span>
+        <span class="txt"><span class="lab">Form Bebas Laboratorium</span>
+          <span class="hint">Surat keterangan bebas lab <svg class="arr" viewBox="0 0 16 16" fill="none"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="alur">
+  <div class="wrap">
+    <p class="eyebrow">Prosedur</p>
+    <h2 class="section-title">Sepuluh Tahapan Ujian Sidang</h2>
+    <p class="section-lede">Dilaksanakan secara berurutan, dari persetujuan pembimbing hingga pengumuman jadwal sidang. Setiap tahap memuat pelaksana dan keluaran yang diharapkan.</p>
+
+    <div class="timeline">
+      <div class="track">
+
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Persetujuan Dosen Pembimbing</h3>
+          <p>Mahasiswa meminta persetujuan dosen pembimbing dan memperoleh tanda tangan pada naskah skripsi/artikel.</p>
+          <div class="meta"><span class="tag">Mahasiswa &amp; Pembimbing</span><span class="tag out">Naskah ber-TTD</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Cek Plagiarisme</h3>
+          <p>Mahasiswa mengunggah naskah yang telah ditandatangani melalui Form Cek Plagiarisme.</p>
+          <div class="meta"><span class="tag">Mahasiswa</span><span class="tag out">Naskah terunggah</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Verifikasi Turnitin oleh Prodi</h3>
+          <p>Program Studi memeriksa tingkat kemiripan (similarity) naskah menggunakan Turnitin.</p>
+          <div class="meta"><span class="tag">Program Studi</span><span class="tag out">Hasil similarity</span></div>
+        </div>
+
+        <div class="decision">
+          <div class="diamond"><span>?</span></div>
+          <div class="dbody">
+            <h3>Keputusan — Lolos Cek Plagiarisme?</h3>
+            <div class="branch"><span class="b-lab no">Tidak</span><p>Mahasiswa merevisi naskah sesuai arahan, lalu mengunggah kembali — <b>kembali ke Tahap 2</b> hingga dinyatakan lolos.</p></div>
+            <div class="branch"><span class="b-lab yes">Ya</span><p>Lanjut ke Tahap 4 untuk mengunggah berkas persyaratan sidang.</p></div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="num">4</div>
+          <h3>Unggah Berkas Persyaratan Sidang</h3>
+          <p>Mahasiswa mengunggah seluruh dokumen persyaratan sesuai jalur yang dipilih (Jalur Skripsi atau Artikel Setara Skripsi).</p>
+          <div class="meta"><span class="tag">Mahasiswa</span><span class="tag out">Berkas terunggah</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">5</div>
+          <h3>Isi Formulir Pendaftaran Sidang</h3>
+          <p>Setelah seluruh berkas terunggah, mahasiswa mengunduh dan mengisi Formulir Pendaftaran Sidang.</p>
+          <div class="meta"><span class="tag">Mahasiswa</span><span class="tag out">Formulir terisi</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">6</div>
+          <h3>Serahkan Berkas Fisik ke Prodi</h3>
+          <p>Mahasiswa menyerahkan berkas fisik dalam <b>map biru</b> ke Program Studi (rincian pada bagian Berkas Fisik).</p>
+          <div class="meta"><span class="tag">Mahasiswa</span><span class="tag out">Berkas fisik</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">7</div>
+          <h3>Ajukan ACC Dosen Pembimbing di SIAS</h3>
+          <p>Mahasiswa mengajukan persetujuan (ACC) dosen pembimbing melalui SIAS.</p>
+          <div class="meta"><span class="tag">Mahasiswa &amp; Pembimbing</span><span class="tag out">ACC pembimbing</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">8</div>
+          <h3>Ajukan ke Program Studi di SIAS</h3>
+          <p>Setelah memperoleh ACC pembimbing, mahasiswa mengajukan proses selanjutnya kepada Program Studi melalui SIAS.</p>
+          <div class="meta"><span class="tag">Mahasiswa</span><span class="tag out">Pengajuan prodi</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">9</div>
+          <h3>Verifikasi Kelengkapan oleh Prodi</h3>
+          <p>Program Studi memeriksa kelengkapan administrasi dan persyaratan sidang.</p>
+          <div class="meta"><span class="tag">Program Studi</span><span class="tag out">Hasil verifikasi</span></div>
+        </div>
+
+        <div class="step">
+          <div class="num">10</div>
+          <h3>Pengumuman Jadwal Sidang</h3>
+          <p>Program Studi menerbitkan dan mengumumkan jadwal ujian sidang. Mahasiswa siap mengikuti sidang.</p>
+          <div class="meta"><span class="tag">Program Studi</span><span class="tag out">Jadwal sidang</span></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUIREMENTS -->
+<section id="berkas">
+  <div class="wrap">
+    <p class="eyebrow">Persyaratan</p>
+    <h2 class="section-title">Berkas yang Harus Diunggah</h2>
+    <p class="section-lede">Pilih jalur sesuai kelulusan Anda. Unggah seluruh dokumen melalui Form Pengumpulan Berkas Persyaratan Sidang.</p>
+
+    <div class="tabs" role="tablist" aria-label="Pilih jalur">
+      <button class="tab" role="tab" id="tab-skripsi" aria-controls="panel-skripsi" aria-selected="true">Jalur Skripsi</button>
+      <button class="tab" role="tab" id="tab-artikel" aria-controls="panel-artikel" aria-selected="false">Jalur Artikel Setara Skripsi</button>
+    </div>
+
+    <div class="panel active" id="panel-skripsi" role="tabpanel" aria-labelledby="tab-skripsi">
+      <div class="req-head"><h3>Jalur Skripsi</h3><span class="count">15 dokumen</span></div>
+      <ol class="docs">
+        <li><span class="n">1</span><span class="d">Scan KTP</span></li>
+        <li><span class="n">2</span><span class="d">Scan Kartu Keluarga (KK)</span></li>
+        <li><span class="n">3</span><span class="d">Scan Legalisir Ijazah SMA/SMK/MA</span></li>
+        <li><span class="n">4</span><span class="d">Scan Cover dan Lembar Pengesahan Skripsi</span></li>
+        <li><span class="n">5</span><span class="d">Scan Transkrip Nilai</span></li>
+        <li><span class="n">6</span><span class="d">Dokumen Skripsi Lengkap (disetujui pembimbing)</span></li>
+        <li><span class="n">7</span><span class="d">Dokumen Artikel Turunan Skripsi</span></li>
+        <li><span class="n">8</span><span class="d">Bukti Submit Artikel Turunan ke Jurnal Tujuan</span></li>
+        <li><span class="n">9</span><span class="d">Sertifikat Pemakalah/Presenter Seminar Internasional</span></li>
+        <li><span class="n">10</span><span class="d">Surat Keterangan Bebas Plagiarisme</span></li>
+        <li><span class="n">11</span><span class="d">Lembar Pelaksanaan Bimbingan</span></li>
+        <li><span class="n">12</span><span class="d">Sertifikat TOEFL/PTESOL</span></li>
+        <li><span class="n">13</span><span class="d">Sertifikat MOKA-KU dan MODP</span></li>
+        <li><span class="n">14</span><span class="d">Sertifikat HKI (Hak Kekayaan Intelektual)</span></li>
+        <li><span class="n">15</span><span class="d">Surat Keterangan Bebas Laboratorium</span></li>
+      </ol>
+    </div>
+
+    <div class="panel" id="panel-artikel" role="tabpanel" aria-labelledby="tab-artikel" hidden>
+      <div class="req-head"><h3>Jalur Artikel Setara Skripsi</h3><span class="count">16 dokumen</span></div>
+      <ol class="docs">
+        <li><span class="n">1</span><span class="d">Scan KTP</span></li>
+        <li><span class="n">2</span><span class="d">Scan Kartu Keluarga (KK)</span></li>
+        <li><span class="n">3</span><span class="d">Scan Legalisir Ijazah Terakhir</span></li>
+        <li><span class="n">4</span><span class="d">Scan Cover &amp; Lembar Pengesahan Artikel Setara Skripsi</span></li>
+        <li><span class="n">5</span><span class="d">Scan Transkrip Nilai</span></li>
+        <li><span class="n">6</span><span class="d">Dokumen Artikel yang Telah Disubmit/Dipublikasi</span></li>
+        <li><span class="n">7</span><span class="d">LoA atau Bukti Accepted/Diterima</span></li>
+        <li><span class="n">8</span><span class="d">Bukti Submit Artikel</span></li>
+        <li><span class="n">9</span><span class="d">Bukti Review &amp; Pengiriman Kembali Hasil Revisi</span></li>
+        <li><span class="n">10</span><span class="d">Surat Ket. Artikel Sebidang Kajian dengan Prodi <em>ttd Ketua Program Studi</em></span></li>
+        <li><span class="n">11</span><span class="d">Surat Ket. Artikel Setara dengan Skripsi <em>ttd Direktur</em></span></li>
+        <li><span class="n">12</span><span class="d">Sertifikat Pemakalah/Presenter Seminar Internasional</span></li>
+        <li><span class="n">13</span><span class="d">Lembar Pelaksanaan Bimbingan</span></li>
+        <li><span class="n">14</span><span class="d">Sertifikat TOEFL/PTESOL</span></li>
+        <li><span class="n">15</span><span class="d">Sertifikat MOKA-KU dan MODP</span></li>
+        <li><span class="n">16</span><span class="d">Surat Keterangan Bebas Laboratorium</span></li>
+      </ol>
+    </div>
+
+    <div class="mapbiru">
+      <h3><span class="folder"></span> Berkas Fisik — Map Biru</h3>
+      <p class="small">Diserahkan langsung ke Program Studi dalam map berwarna biru.</p>
+      <div class="pills">
+        <span class="pill">FC KTP</span>
+        <span class="pill">FC Kartu Keluarga</span>
+        <span class="pill">Cover</span>
+        <span class="pill">Legalisir Ijazah SMA</span>
+        <span class="pill">Lembar Pengesahan Skripsi</span>
+        <span class="pill">Transkrip Nilai</span>
+        <span class="pill only">Letter of Acceptance (LoA) — khusus Jalur Artikel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NAMING RULE -->
+<section class="naming" id="penamaan">
+  <div class="wrap">
+    <p class="eyebrow">Aturan Berkas</p>
+    <h2 class="section-title">Penamaan File</h2>
+    <p class="section-lede">Kerapian dan konsistensi nama file sangat membantu Program Studi mempercepat proses verifikasi dan penjadwalan sidang.</p>
+    <div class="rulebox">
+      <p>Setiap file yang diunggah dinamai sesuai <b>jenis dokumen diikuti nama depan Anda</b>.</p>
+      <div class="example">
+        <div class="row"><span class="k">Pola:</span><span class="file">[Jenis Dokumen]</span><span class="plus">+</span><span class="file">[Nama Depan]</span></div>
+        <div class="row"><span class="k">Contoh:</span><span class="file">Scan KTP Andika</span></div>
+        <div class="row"><span class="k"></span><span class="file">Scan Legalisir Ijazah SMA Andika</span></div>
+        <div class="row"><span class="k"></span><span class="file">Transkrip Nilai Andika</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTES -->
+<section class="notes" id="catatan">
+  <div class="wrap">
+    <p class="eyebrow">Perhatikan</p>
+    <h2 class="section-title">Catatan Penting</h2>
+    <ul>
+      <li><span class="mark">›</span><span>Pastikan seluruh berkas diunggah sesuai format penamaan file yang telah ditentukan untuk mempercepat verifikasi dan penjadwalan sidang.</span></li>
+      <li><span class="mark">›</span><span>Kerapian berkas dan penamaan file yang sesuai sangat membantu Program Studi dalam mempercepat proses verifikasi dan penjadwalan.</span></li>
+      <li><span class="mark">›</span><span>Mahasiswa <b>Jalur Artikel Setara Skripsi</b> wajib melampirkan LoA sebagai bagian dari berkas fisik.</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Program Studi PGSD — Kampus UPI di Serang</h4>
+        <p>Jalan Ciracas Nomor 02, Serang 42116</p>
+        <p>Telepon: (0254) 200277 &nbsp;·&nbsp; Faksimile: (0254) 200277</p>
+        <p>Laman: <a href="https://kd-serang.upi.edu" target="_blank" rel="noopener">kd-serang.upi.edu</a></p>
+        <p>Surel: <a href="mailto:dirkamda_serang@upi.edu">dirkamda_serang@upi.edu</a></p>
+      </div>
+      <div>
+        <h4>Dokumen Acuan</h4>
+        <p>Standar Operasional Prosedur (SOP)</p>
+        <p>Pelayanan Ujian Sidang Skripsi — PGSD UPI Kampus Serang</p>
+        <p style="margin-top:.6rem"><a href="#atas">↑ Kembali ke atas</a></p>
+      </div>
+    </div>
+    <div class="sign">
+      Ditetapkan di Serang, 27 Juni 2026 — <b>Dr. Andika Arisetyawan, M.Si.</b>, Ketua Program Studi PGSD UPI Kampus Serang.
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var tabs = document.querySelectorAll('.tab');
+    function select(tab){
+      tabs.forEach(function(t){
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        if(panel){
+          panel.classList.toggle('active', on);
+          if(on){ panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden',''); }
+        }
+      });
+    }
+    tabs.forEach(function(tab, i){
+      tab.addEventListener('click', function(){ select(tab); });
+      tab.addEventListener('keydown', function(e){
+        if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
+          e.preventDefault();
+          var dir = e.key === 'ArrowRight' ? 1 : -1;
+          var next = tabs[(i + dir + tabs.length) % tabs.length];
+          next.focus(); select(next);
+        }
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
